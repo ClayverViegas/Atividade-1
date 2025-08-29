@@ -1,0 +1,62 @@
+.section-servicos {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+}
+.cards {
+    display: flex;
+    gap: 18px;
+    
+}
+
+.h1-section1 {
+    font-size: 2.1rem;
+    color: #34373D;
+    /* text-align: center; */
+}
+
+.card-box1, .card-box2, .card-box3 {
+    display: flex;
+    flex-direction: column;
+    width: 237px;
+    height: 209px;
+    /* border: 2px solid red; */
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.card-box1 img{
+    width: 41px;
+    height: 57px;
+
+}
+
+.card-box1, .card-box2, .card-box3 h1 {
+    font-size: 1.2rem;
+    color: #535458;
+    font-weight: 600;
+
+}
+
+.card-box1, .card-box2, .card-box3 {
+    font-size: 0.9rem;
+    color: #656667;
+    font-weight: 400;
+}
+
+.card-box1:hover, .card-box2:hover, .card-box3:hover {
+    transform: scale(1.03);
+}
+
+
+
+
+@media screen and (max-width: 790px) { 
+    .cards {
+        flex-direction: column;
+    }
+}

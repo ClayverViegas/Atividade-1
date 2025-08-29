@@ -1,0 +1,45 @@
+.header {
+    display: flex;
+    justify-content: space-between;
+}
+.header-left, .header-right {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.header-left img {
+    width: 48px;
+    height: 48px;
+}
+
+.header-right {
+    gap: 34px;
+}
+.header-right span {
+    font-size: 1rem;
+    font-weight: 400;
+    color: #686869;
+}
+
+.header-left {
+    gap: 7px;
+}
+
+.header-left h1 {
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: #333437;
+}
+
+@media screen and (max-width: 470px) {
+    .header {
+        flex-direction: column;
+    }
+
+    .header-right {
+        flex-direction: column;
+    }
+
+}

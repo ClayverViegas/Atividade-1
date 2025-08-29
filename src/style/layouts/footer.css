@@ -1,0 +1,34 @@
+.footer {
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+.text-left-footer,.text-right-footer {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+.text-left-footer h1 {
+    font-size: 1.1rem;
+    color: #535457;
+    font-weight: 500;
+}
+
+.text-left-footer span{
+    font-size: 1rem;
+    color: #68696A;
+    font-weight: 400;
+
+}
+
+.text-right-footer span {
+    font-size: 1rem;
+    color: #616263;
+    font-weight: 400;
+}
+
+.text-right-footer {
+    gap: 27px;
+}

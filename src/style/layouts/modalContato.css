@@ -1,0 +1,28 @@
+.modal-contato span{
+    font-size: 1.6rem;
+    color: #393C40;
+    font-weight: 600;
+
+}
+.modal-contato h1 {
+    font-size: 1rem;
+    color: #525355;
+
+}
+
+.modal-contato {
+    display: flex;
+    flex-direction: column;
+    padding: 30px;
+    border: 2px solid red;
+    width: 365px;
+    height: 508px;
+}
+
+.modal-contato button {
+    background-color: #27BE51;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    color: #B6E7BF;
+}
